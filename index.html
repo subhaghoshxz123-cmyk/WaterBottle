@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Bottle Planet</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="particles"></div>
+    <button id="darkModeToggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+    <header id="hero">
+        <div class="hero-content">
+            <h1><i class="fas fa-globe fa-spin"></i> Welcome to Water Bottle Planet!</h1>
+            <p>A sustainable utopia where recycling reigns supreme.</p>
+            <a href="#about" class="cta-button">Explore Now</a>
+        </div>
+    </header>
+    <nav>
+        <a href="#home"><i class="fas fa-home"></i> Home</a>
+        <a href="#about"><i class="fas fa-info-circle"></i> About</a>
+        <a href="#inhabitants"><i class="fas fa-users"></i> Inhabitants</a>
+        <a href="#gallery"><i class="fas fa-images"></i> Gallery</a>
+        <a href="#quiz"><i class="fas fa-question-circle"></i> Quiz</a>
+        <a href="#tour"><i class="fas fa-route"></i> Virtual Tour</a>
+        <a href="#shop"><i class="fas fa-shopping-bag"></i> Shop</a>
+        <a href="#blog"><i class="fas fa-blog"></i> Blog</a>
+        <a href="#visit"><i class="fas fa-rocket"></i> Visit Us</a>
+        <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+    </nav>
+    <section id="home">
+        <h2>Home</h2>
+        <div class="bottle-animation">
+            <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&h=300&fit=crop" alt="Bouncing Bottle" class="bottle" loading="lazy">
+        </div>
+        <p>Imagine a planet where skyscrapers are built from stacked water bottles, oceans are filled with floating caps, and the air smells like plastic freshness. Water Bottle Planet is a sustainable utopia where recycling is the law of the land!</p>
+        <div class="fun-facts">
+            <div class="fact">
+                <h3>Fun Fact 1</h3>
+                <p>Over 500 billion plastic bottles are produced annually—enough to circle the Earth 4 times!</p>
+            </div>
+            <div class="fact">
+                <h3>Fun Fact 2</h3>
+                <p>Our planet recycles 100% of its waste into new creations.</p>
+            </div>
+        </div>
+    </section>
+    <section id="about">
+        <h2>About</h2>
+        <img src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?w=600&h=400&fit=crop" alt="Planet View" class="section-image" loading="lazy">
+        <p>Water Bottle Planet orbits a distant star, formed from the discarded plastics of Earth. Its gravity is light, making everything bouncy. The planet's motto: "Reduce, Reuse, Recycle... or Else!"</p>
+    </section>
+    <section id="inhabitants">
+        <h2>Inhabitants</h2>
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=400&fit=crop" alt="Bottle Bots" class="section-image" loading="lazy">
+        <p>The Bottle Bots: Friendly robots made from old bottles. They collect trash and build homes. Humans who visit must pledge to recycle forever.</p>
+    </section>
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="slider">
+            <div class="slides">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop" alt="Recycling Art" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=600&h=400&fit=crop" alt="Plastic Structures" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=400&fit=crop" alt="Eco Planet" loading="lazy">
+            </div>
+            <button class="prev" aria-label="Previous Slide"><i class="fas fa-chevron-left"></i></button>
+            <button class="next" aria-label="Next Slide"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+    <section id="quiz">
+        <h2>Recycling Quiz</h2>
+        <div id="quizContainer">
+            <div class="question" data-question="1">
+                <p>What percentage of plastic is recycled globally?</p>
+                <button class="answer" data-correct="false">10%</button>
+                <button class="answer" data-correct="true">9%</button>
+                <button class="answer" data-correct="false">50%</button>
+            </div>
+            <div class="question" data-question="2" style="display:none;">
+                <p>Which material is most recycled?</p>
+                <button class="answer" data-correct="false">Glass</button>
+                <button class="answer" data-correct="true">Paper</button>
+                <button class="answer" data-correct="false">Plastic</button>
+            </div>
+            <div id="quizResult" style="display:none;"></div>
+        </div>
+    </section>
+    <section id="tour">
+        <h2>Virtual Tour</h2>
+        <div class="tour-container">
+            <div class="tour-scene" id="scene1">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=500&fit=crop" alt="Tour Scene 1" loading="lazy">
+                <p>Welcome to the Bottle City! Click to explore.</p>
+            </div>
+            <div class="tour-scene" id="scene2" style="display:none;">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=500&fit=crop" alt="Tour Scene 2" loading="lazy">
+                <p>Behold the Recycling Factory!</p>
+            </div>
+            <button id="nextScene">Next Scene</button>
+        </div>
+    </section>
+    <section id="shop">
+        <h2>Eco-Shop</h2>
+        <div class="shop-grid">
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=300&h=200&fit=crop" alt="Recycled Bottle" loading="lazy">
+                <h3>Recycled Bottle</h3>
+                <p>$5.99</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=300&h=200&fit=crop" alt="Eco Bag" loading="lazy">
+                <h3>Eco Bag</h3>
+                <p>$12.99</p>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+    </section>
+    <section id="blog">
+        <h2>Blog</h2>
+        <article class="blog-post">
+            <h3>The Future of Recycling</h3>
+            <p>Discover how Water Bottle Planet is leading the way...</p>
+        </article>
+        <article class="blog-post">
+            <h3>Top 10 Eco-Tips</h3>
+            <p>Simple ways to reduce your carbon footprint...</p>
+        </article>
+    </section>
+    <section id="visit">
+        <h2>Visit Us</h2>
+        <img src="https://images.unsplash.com/photo-1446776877081-d282a0f896e2?w=600&h=400&fit=crop" alt="Spaceship" class="section-image" loading="lazy">
+        <p>To visit, you'll need a spaceship made of recycled materials. Tours include bottle-building workshops and eco-adventures. Book now!</p>
+        <div class="testimonials">
+            <blockquote>"An eye-opening experience! I recycled my whole life after visiting." - Eco Traveler</blockquote>
+            <blockquote>"The Bottle Bots are adorable and the planet is gorgeous." - Space Enthusiast</blockquote>
+        </div>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.9537353153168!3d-37.816279742021665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0f11fd81%3A0xf577d4a32b7c8b8!2sMelbourne%20CBD%2C%20Victoria%2C%20Australia!5e0!3m2!1sen!2sus!4v1633072800000!5m2!1sen!2sus" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+    <section id="contact">
+        <h2>Contact</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required aria-label="Name">
+            <input type="email" id="email" placeholder="Your Email" required aria-label="Email">
+            <textarea id="message" placeholder="Message" rows="4" required aria-label="Message"></textarea>
+            <button type="submit"><i class="fas fa-paper-plane"></i> Send Message</button>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2023 Water Bottle Planet. All rights recycled. <i class="fas fa-recycle"></i></p>
+    </footer>
+    <div id="chatbot" style="display:none;">
+        <div id="chatWindow">
+            <div id="chatMessages"></div>
+            <input type="text" id="chatInput" placeholder="Ask me about recycling...">
+            <button id="sendChat">Send</button>
+        </div>
+        <button id="chatToggle"><i class="fas fa-comments"></i></button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
